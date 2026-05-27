@@ -1,0 +1,51 @@
+.panel {
+  margin-top: 20px;
+  border-top: 1px solid #333;
+  padding-top: 12px;
+}
+
+.heading {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+.name {
+  color: #ccc;
+}
+
+.count {
+  color: #fff;
+  font-weight: 600;
+  min-width: 24px;
+  text-align: right;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8px;
+  margin-top: 8px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
